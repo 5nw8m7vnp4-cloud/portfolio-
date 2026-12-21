@@ -1,0 +1,179 @@
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфоліо — Рябуха Христина</title>
+  <style>
+    :root {
+      --bg-page: #bae6fd;
+      --panel-bg: #f6cfa2;
+      --panel-border: #3a2314;
+      --photo-bg: #8d4822;
+      --info-bg: #c98a5b;
+      --text-color: #111111;
+      --photo-text: #fff7ee;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg-page);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text-color);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 16px 0;
+    }
+
+    .portfolio-wrapper {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .box {
+      width: 100%;
+      background-color: var(--panel-bg);
+      border: 1.5px solid var(--panel-border);
+      border-radius: 10px;
+    }
+
+    .header-box {
+      padding: 12px 16px;
+      text-align: center;
+    }
+
+    .header-box h1 {
+      font-size: clamp(1.5rem, 4vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .main-box {
+      padding: 18px 20px 34px;
+    }
+
+    .motto {
+      text-align: center;
+      font-size: clamp(0.85rem, 1.8vw, 1.05rem);
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(190px, 260px) 1fr;
+      gap: 28px;
+      align-items: stretch;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .photo-slot {
+      background-color: var(--photo-bg);
+      border-radius: 16px;
+      aspect-ratio: 3 / 4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      text-align: center;
+      color: var(--photo-text);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      overflow: hidden;
+    }
+
+    .photo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .info-card {
+      background-color: var(--info-bg);
+      border-radius: 22px;
+      padding: 26px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      justify-content: flex-start;
+    }
+
+    .info-row {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      line-height: 1.4;
+      font-weight: 700;
+    }
+
+    .info-row span {
+      font-weight: 400;
+    }
+
+    .footer-box {
+      padding: 12px 16px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 680px) {
+      .content-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .photo-slot {
+        max-width: 240px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .info-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="portfolio-wrapper">
+    <header class="box header-box">
+      <h1>Портфоліо</h1>
+    </header>
+
+    <main class="box main-box">
+      <p class="motto">Моє життєве кредо</p>
+
+      <div class="content-grid">
+        <div class="photo-slot">
+          <!-- Завантажте фото у репозиторій (наприклад, photo.jpg) і замініть рядок нижче -->
+          Місце для фото
+        </div>
+
+        <section class="info-card" aria-label="Дані про особу">
+          <p class="info-row">Ім'я та прізвище: <span>Рябуха Христина</span></p>
+          <p class="info-row">Дата народження: <span>08.11.2009</span></p>
+          <p class="info-row">Місце навчання: <span>Ніжинський міський ліцей</span></p>
+          <p class="info-row">Сфери інтересів: <span>спорт, права людини, закони</span></p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="box footer-box">
+      2026 © Рябуха Христина
+    </footer>
+  </div>
+</body>
+</html>
